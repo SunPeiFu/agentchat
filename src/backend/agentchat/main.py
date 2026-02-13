@@ -18,6 +18,7 @@ warnings.filterwarnings("ignore")
 async def register_router(app: FastAPI):
     from agentchat.api.router import router
 
+    # 设置router
     app.include_router(router)
 
     # 健康探针
